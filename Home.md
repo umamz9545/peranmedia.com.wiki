@@ -1,0 +1,1 @@
+[Keterbatasan alat pemuas kebutuhan dalam ilmu ekonomi disebut](https://www.peranmedia.com/2020/12/keterbatasan-alat-pemuas-kebutuhan-dalam-ilmu-ekonomi-disebut.html) kelangkaan, karena keinginan yang tidak terbatas dan alat pemuas kebutuhan yang terbatas, maka sebutan lain dari keterbatasan alat pemuas kebutuhan dalam ilmu ekonomi adalah kelangkaan.
